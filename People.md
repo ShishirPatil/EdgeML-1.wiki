@@ -14,6 +14,7 @@
 - [Raghavendra Udupa](https://www.microsoft.com/en-us/research/people/raghavu/)
 - [Rahul Sharma](https://www.microsoft.com/en-us/research/people/rahsha/)
 - [Shishir Patil](https://shishirpatil.github.io/)
+- [Sridhar Gopinath](http://sridhargopinath.in)
 - [Suresh Parthasarathy](https://www.microsoft.com/en-us/research/people/supartha/)
 - Suvadeep Hajra
 - [Vivek Gupta](https://vgupta123.github.io/)
